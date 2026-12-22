@@ -1,24 +1,26 @@
 # PANDA Survivors
 
-**Demo 24** · A Windows playtest
+[**Download Demo 38 for Windows**](https://github.com/XilDane/panda-survivors-demo/releases/download/demo-38/PANDA-Survivors-Demo-38-Windows-x64.zip) · 497 MiB · 64-bit · DirectX 12
 
-[**Download PANDA Survivors for Windows**](https://github.com/XilDane/panda-survivors-demo/releases/download/demo-24/PANDA-Survivors-Demo-24-Windows-x64.zip) · 436 MiB · 64-bit · DirectX 12
+Choose from 14 pandas, dodge through the crowds and build a set of equipment as you go. Defeat the Porcelain Regent to unlock your panda’s House Special. Take that recipe into a run with a different panda and look for a visiting chef at the two-minute mark.
+
+### How to play
 
 1. Right-click the downloaded ZIP and choose **Extract All**.
-2. Open the extracted folder and double-click **PANDA-Survivors-Demo-24.exe**.
-3. Choose **Play**, pick a hero and keep moving. Your spells fire automatically.
+2. Open the extracted folder and double-click **PANDA-Survivors-Demo-38.exe**.
+3. Choose **Play**, pick a panda and select a starting location. Your spells fire automatically.
 
-Use **WASD** or the **arrow keys** to move, **1–3** to choose an upgrade and **Esc** to pause. On a gear offer, **Space** and **Esc** can skip both items. Quitting from pause ends the run immediately.
+Move with **WASD** or the **arrow keys**. Use **1–3** to choose an upgrade, **E** to check equipment and **Esc** to pause.
 
-This playtest is unsigned, so Windows may show a publisher warning. You don’t need to install Godot. The ZIP includes the game, controls and engine notices.
+The game runs without an installer or a separate copy of Godot. This playtest is unsigned, so Windows may warn or block it. Leave your security settings enabled.
 
-Thanks for playing! Tell us which hero and map you tried and what surprised you.
+If you send feedback, tell us which panda you chose, where you started and what happened. Thanks for playing!
 
 <details>
-<summary>Verify the ZIP</summary>
+<summary>Verify the Windows ZIP</summary>
 
-SHA-256 `4901ddd674708f3cb85fe6ab9f2fcbc1a2806d354c145ab524cf8fe194538d7e`
+SHA-256 `a92cabc1c1bb3f2c22f6d4eabb793e30c4b1892fb12c40731f2164bd88114e65`
 
 </details>
 
-[View the release](https://github.com/XilDane/panda-survivors-demo/releases/tag/demo-24)
+[Demo 38 release](https://github.com/XilDane/panda-survivors-demo/releases/tag/demo-38) · [Earlier playtest](https://github.com/XilDane/panda-survivors-demo/releases/tag/demo-24)
