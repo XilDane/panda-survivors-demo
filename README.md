@@ -1,33 +1,32 @@
 # PANDA Survivors
 
-[**Download Demo 42 for Windows**](https://github.com/XilDane/panda-survivors-demo/releases/download/demo-42/PANDA-Survivors-Demo-42-Windows-x64.zip) · 665 MiB · 64-bit · DirectX 12
+[**Download Demo 45 for Windows**](https://github.com/XilDane/panda-survivors-demo/releases/download/demo-45/PANDA-Survivors-Demo-45-Windows-x64.zip) · 867 MiB · 64-bit · DirectX 12
 
 Choose one of 14 pandas, dodge through crowds of fruit and build a set of spells and equipment. Reach Bamboo Forest to face Rockin and Lhey.
 
-### Since Demo 40
+### Since Demo 42
 
-- All 33 spells wait for an enemy in reach. Try circling a crowd with Seasoned Skillet to catch several enemies in one swing.
-- Look for the dragon in Thunder Cyclone, ice spreading through Glacier Grove and the black moon in Ink Eclipse. Each spell has its own launch sound.
-- Pick from 14 new panda portraits. Hover over a spell card and press **F** to flip it. Drag a new piece of equipment to inspect it or press **E** to compare it.
-- Watch the count under a magnet to see how many loose buns it can collect. An empty magnet still gets used up.
+- Explore six districts. Cross the new bridges, follow the flooded rice terraces and look for a different picnic spread in each area. Open the field book with **I** and click a chef to pin their food stall. Visit all six for an extra shot.
+- Build around four active slots and five spell ranks. From level 5, press **F** to spend an earned Lucky Steamer spin. Pick your prize right on the reels. Fusion spells inherit the average rank of the two ingredients, rounded up.
+- Watch milk tea splash off Boba Pearls, follow Flying Dumpling's red packet and try the new Thunder Cyclone and Tornado effects. When a Durian jumps, its landing circle shows where to dodge.
 
 ### How to play
 
-1. Right-click the downloaded ZIP and choose **Extract All**.
-2. Open the extracted folder and double-click **PANDA-Survivors-Demo-42.exe**.
-3. Choose **Play**, pick a panda and select a starting location. Your spells fire automatically.
+1. Download **PANDA-Survivors-Demo-45-Windows-x64.zip** and choose **Extract All**.
+2. Open the extracted folder and double-click **PANDA-Survivors-Demo-45.exe**.
+3. Choose **Play**, pick a panda and select a starting location. Spells fire automatically.
 
-Move with **WASD** or the **arrow keys**. Use **1–3** to choose an upgrade, **E** to check equipment and **Esc** to pause.
+Move with **WASD** or the **arrow keys**. Use **1–3** to pick upgrades, **E** to inspect equipment and **Esc** to pause.
 
-Demo 42 keeps separate saves. No installer or separate copy of Godot is needed. Windows may warn about or block this unsigned playtest. Leave your security settings enabled.
-
-If you send feedback, tell us which panda you chose, where you started and what happened. Thanks for playing!
+Demo 45 uses a fresh save folder and leaves earlier saves alone. Windows may warn about or block this unsigned playtest. Keep your security settings enabled.
 
 <details>
 <summary>Verify the Windows ZIP</summary>
 
-SHA-256 `f09168e394e465d63d83650879d0a10ab461e436cfa56a48f650c2c283ab7ad5`
+SHA-256 `b7c7ae8957f9892e080b0e21fe85db35cf76612f7a7c4e1f9625709b87439c64`
 
 </details>
 
-[Demo 42 release](https://github.com/XilDane/panda-survivors-demo/releases/tag/demo-42) · [Previous demo](https://github.com/XilDane/panda-survivors-demo/releases/tag/demo-40)
+If you send feedback, tell us which panda you chose, where you started and what happened. Thanks for playing!
+
+[Demo 45 release](https://github.com/XilDane/panda-survivors-demo/releases/tag/demo-45) · [Previous demo](https://github.com/XilDane/panda-survivors-demo/releases/tag/demo-42)
